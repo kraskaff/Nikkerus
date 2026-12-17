@@ -1,0 +1,15 @@
+NIKKE RU — fan translation notice
+
+This repository contains an unofficial, non-commercial Russian fan translation
+of text strings from the game GODDESS OF VICTORY: NIKKE.
+
+GODDESS OF VICTORY: NIKKE, its characters, story, names and original text are
+the property of their respective rights holders (Shift Up Corp. / Proxima Beta
+and affiliates). This project is not affiliated with or endorsed by them.
+
+The translation database is provided "as is" for personal, non-commercial use
+with a legally obtained copy of the game. No original game text, game assets,
+binaries or files are included in this repository. Original English/Korean
+strings are referenced only by their SHA-256 hashes.
+
+Scripts under tools/ are licensed under the MIT License (see LICENSE).
